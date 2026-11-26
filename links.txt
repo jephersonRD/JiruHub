@@ -1,67 +1,302 @@
-# JiruHub Latino v0.1.0 - Links de Terabox
-#
-# Zom 100 - 12 caps individuales
-zom-100|Temporada 1|01|https://1024terabox.com/s/1YN9Dl6o2yrwr6c924FZDNg
-zom-100|Temporada 1|02|https://1024terabox.com/s/14r11B8q-yHMj9BkR3mQqug
-zom-100|Temporada 1|03|https://1024terabox.com/s/1ut5QfsdZkcJfyjBIS1JuCg
-zom-100|Temporada 1|04|https://1024terabox.com/s/1jo2jspDxsjrgIikpuk0eyA
-zom-100|Temporada 1|05|https://1024terabox.com/s/1TVj2iIsk060A5P0fq0PBbg
-zom-100|Temporada 1|06|https://1024terabox.com/s/1v6cGtitgfde_2r9pAgMRTQ
-zom-100|Temporada 1|07|https://1024terabox.com/s/1dpJbpo6Zo0WSNupDYG5Gxg
-zom-100|Temporada 1|08|https://1024terabox.com/s/1bg08Zq7-FAEwo9AotmmIGA
-zom-100|Temporada 1|09|https://1024terabox.com/s/1XzeclUcpPsxgFL2CFmsKMw
-zom-100|Temporada 1|10|https://1024terabox.com/s/10879Jf5A-3FTfJgS1tHkhA
-zom-100|Temporada 1|11|https://1024terabox.com/s/16JT94sKtSJLMbNcqV-reOA
-zom-100|Temporada 1|12|https://1024terabox.com/s/10FEiDOTjiNvWEiKwhXqbtA
-#
-# Cyberpunk Edgerunners - Carpeta compartida (10 caps)
-# Abrir en navegador: https://1024terabox.com/s/18a5o6HdJNpC57x0RmZfBtA
-cyberpunk-edgerunners|Temporada 1|01|https://1024terabox.com/s/11G9VP6nery0O8J5PiP_vUA
-cyberpunk-edgerunners|Temporada 1|02|https://1024terabox.com/s/1haNNGfZDxbkNzKxIe1vbpg
-cyberpunk-edgerunners|Temporada 1|03|https://1024terabox.com/s/1X5bUJCSUH3T8F3bMXh1Sew
-cyberpunk-edgerunners|Temporada 1|04|https://1024terabox.com/s/1ViV95G2WvKHrygWFvYO-qg
-cyberpunk-edgerunners|Temporada 1|05|https://1024terabox.com/s/1yLOqm1Lg49cOfgkR6es2lQ
-cyberpunk-edgerunners|Temporada 1|06|https://1024terabox.com/s/1s5iz_h4hHJbSfEa_DhcZPw
-cyberpunk-edgerunners|Temporada 1|07|https://1024terabox.com/s/1Tg8xYieKtDVmmYTw9V3Iaw
-cyberpunk-edgerunners|Temporada 1|08|https://1024terabox.com/s/1oG6YnZbovcQ_z3hyts4PqQ
-cyberpunk-edgerunners|Temporada 1|09|https://1024terabox.com/s/1BqEygyjkHoJKOEDG_-WPgA
-cyberpunk-edgerunners|Temporada 1|10|https://1024terabox.com/s/1g1lPF2aHRCSoVjaTP6Wqow
-#
-# Tsuki ga Michibiku Isekai Douchuu - PENDIENTE (agregar links individuales)
-tsuki-ga-michibiku-isekai-douchuu|Temporada 1|01|https://1024terabox.com/s/1K7Mzb6X0tkC2oplX7ZnEEg
-tsuki-ga-michibiku-isekai-douchuu|Temporada 1|02|https://1024terabox.com/s/1rtqh69nGt_nz1O70qxbkmQ
-tsuki-ga-michibiku-isekai-douchuu|Temporada 1|03|https://1024terabox.com/s/1yRUHNQOQICu_ua3L1p7XVAE
-tsuki-ga-michibiku-isekai-douchuu|Temporada 1|04|https://1024terabox.com/s/1mB8M98ZtIf2cz54qNCSiiw
-tsuki-ga-michibiku-isekai-douchuu|Temporada 1|05|https://1024terabox.com/s/1cZ-cPhRWF6mCy1MHXhEQRQ
-tsuki-ga-michibiku-isekai-douchuu|Temporada 1|06|https://1024terabox.com/s/1nJFFuM62SP1-m4FL4g4i6A
-tsuki-ga-michibiku-isekai-douchuu|Temporada 1|07|https://1024terabox.com/s/1KKikMzy-N86tOi1LDHc7-A
-tsuki-ga-michibiku-isekai-douchuu|Temporada 1|08|https://1024terabox.com/s/13x5_TaCZveZoxbesRwtkTQ
-tsuki-ga-michibiku-isekai-douchuu|Temporada 1|09|https://1024terabox.com/s/1enpG3B1iNfrf8sDfLgw5kw
-tsuki-ga-michibiku-isekai-douchuu|Temporada 1|10|https://1024terabox.com/s/1JSEpdUXpARSBV1FeKSSP_w
-tsuki-ga-michibiku-isekai-douchuu|Temporada 1|11|https://1024terabox.com/s/197vQjhEO0ClaWbpemEt1Yg
-tsuki-ga-michibiku-isekai-douchuu|Temporada 1|12|https://1024terabox.com/s/1p0dT1PYkaS9UD89Hc-zJRg
-tsuki-ga-michibiku-isekai-douchuu|Temporada 2|01|https://1024terabox.com/s/1Gd2jYnTbNWYM84NmnauC0w
-tsuki-ga-michibiku-isekai-douchuu|Temporada 2|02|https://1024terabox.com/s/1cNNfKvd6ksnYFvVYCr5P0Q
-tsuki-ga-michibiku-isekai-douchuu|Temporada 2|03|https://1024terabox.com/s/1yTu2JL7ZHFK3LPF-FUC48Q
-tsuki-ga-michibiku-isekai-douchuu|Temporada 2|04|https://1024terabox.com/s/148M5DUYE67B7625DN4xPMw
-tsuki-ga-michibiku-isekai-douchuu|Temporada 2|05|https://1024terabox.com/s/1igofH_opBquxcIVvncU-Vg
-tsuki-ga-michibiku-isekai-douchuu|Temporada 2|06|https://1024terabox.com/s/110VxaPauAwgIrJpbNvvEBg
-tsuki-ga-michibiku-isekai-douchuu|Temporada 2|07|https://1024terabox.com/s/1q4ruT8eK9Ukjz40bal9EvQ
-tsuki-ga-michibiku-isekai-douchuu|Temporada 2|08|https://1024terabox.com/s/1R8gOGoO4bruZNXVF-aRiuw
-tsuki-ga-michibiku-isekai-douchuu|Temporada 2|09|https://1024terabox.com/s/1hYEAfhjobyEwclhdEC6vRQ
-tsuki-ga-michibiku-isekai-douchuu|Temporada 2|10|https://1024terabox.com/s/1U7rbJP08WbrJncoE1vNfXw
-tsuki-ga-michibiku-isekai-douchuu|Temporada 2|11|https://1024terabox.com/s/1xBQjbUKkAnoh2hdIEFrlcQ
-tsuki-ga-michibiku-isekai-douchuu|Temporada 2|12|https://1024terabox.com/s/17bOKuT-3oMrtWb8DCXvFZg
-tsuki-ga-michibiku-isekai-douchuu|Temporada 2|13|https://1024terabox.com/s/1V0UczLWLYSiLrTf9PkkXig
-tsuki-ga-michibiku-isekai-douchuu|Temporada 2|14|https://1024terabox.com/s/18g3I28-RnFW3PIaVz0zp9A
-tsuki-ga-michibiku-isekai-douchuu|Temporada 2|15|https://1024terabox.com/s/1Lcv-Qo5E2PKylJxLIJk_Ug
-tsuki-ga-michibiku-isekai-douchuu|Temporada 2|16|https://1024terabox.com/s/1Gwh7P8B8pIUUt7O2aGyUfA
-tsuki-ga-michibiku-isekai-douchuu|Temporada 2|17|https://1024terabox.com/s/1JMDMRSl14cFZBYQQ_L67TA
-tsuki-ga-michibiku-isekai-douchuu|Temporada 2|18|https://1024terabox.com/s/14jpeC7LJMQVGZLNh-4FEzQ
-tsuki-ga-michibiku-isekai-douchuu|Temporada 2|19|https://1024terabox.com/s/1EDuGy_LETA_VAXUa42_5sw
-tsuki-ga-michibiku-isekai-douchuu|Temporada 2|20|https://1024terabox.com/s/1owxNU5EhDArnMuA4_MZzmg
-tsuki-ga-michibiku-isekai-douchuu|Temporada 2|21|https://1024terabox.com/s/1RKGhJIP4ePkWZA6TgM7IUw
-tsuki-ga-michibiku-isekai-douchuu|Temporada 2|22|https://1024terabox.com/s/1mjaqSZzGE-qK4_1XXz1Qpg
-tsuki-ga-michibiku-isekai-douchuu|Temporada 2|23|https://1024terabox.com/s/1K-7iUaUxCfGd_rEIsSUiEw
-tsuki-ga-michibiku-isekai-douchuu|Temporada 2|24|https://1024terabox.com/s/1DNUWeXIeLgCYlrootdO-FQ
-tsuki-ga-michibiku-isekai-douchuu|Temporada 2|25|https://1024terabox.com/s/1rNCaMEHwCjxwSL94XTG0fg
+TAREA: REPARACIÓN COMPLETA, AUDITORÍA Y GENERACIÓN DE APK RELEASE DE JIRUHUB
+
+Actúa como un ingeniero senior especializado en Flutter, Dart, Android SDK, Kotlin, Gradle y publicación de aplicaciones Android.
+
+Tu objetivo es convertir el repositorio de JiruHub en un proyecto Android completamente funcional, corregir todos los errores existentes y generar APK Release para las diferentes arquitecturas de Android, incluyendo una versión universal.
+
+Repositorio oficial:
+https://github.com/jephersonRD/JiruHub.git
+
+Logo oficial de la aplicación:
+https://raw.githubusercontent.com/jephersonRD/JiruHub/main/icons/jiruApk.png
+
+Identidad de la aplicación:
+
+- Nombre: JiruHub
+- Package ID: com.jiruhub.app
+- Versión actual: 0.1.3+1
+- Aplicación Flutter basada en Miru App.
+- Funciones: anime, manga, novelas, reproductor multimedia, extensiones JavaScript, TMDB, AniList, torrents y DLNA.
+
+---
+
+FASE 1. AUDITORÍA COMPLETA DEL REPOSITORIO
+
+Antes de modificar archivos:
+
+1. Examina todo el repositorio.
+2. Identifica todos los errores de compilación.
+3. Comprueba que no falte ningún archivo necesario.
+4. Revisa las dependencias de pubspec.yaml y pubspec.lock.
+5. Comprueba la compatibilidad de todos los plugins con Android.
+6. Inspecciona AndroidManifest.xml, Kotlin, Gradle y los archivos de configuración.
+7. Comprueba que las funciones originales de JiruHub no se pierdan durante las reparaciones.
+
+No te limites a los errores conocidos. Busca también errores adicionales que puedan impedir la compilación o provocar fallos durante la ejecución.
+
+FASE 2. CORREGIR TODOS LOS BLOQUEADORES
+
+El análisis inicial detectó los siguientes problemas. Debes resolverlos todos:
+
+1. MainActivity duplicada:
+   
+   - Existe una MainActivity.kt duplicada en:
+     android/app/src/main/kotlin/com/example/jiru_windows/MainActivity.kt
+   - Elimina la implementación duplicada incorrecta.
+   - Conserva una sola MainActivity en el paquete correcto com.jiruhub.app.
+   - Comprueba que el namespace y applicationId coincidan.
+
+2. Actualización de Gradle:
+   
+   - Migrar la configuración antigua de Gradle al sistema declarativo plugins {}.
+   - Eliminar configuraciones incompatibles con Flutter moderno.
+   - Configurar versiones compatibles de Gradle, Android Gradle Plugin y Kotlin.
+
+3. Actualización de Android Gradle Plugin:
+   
+   - Utilizar AGP 8.13.1 o una versión posterior compatible.
+   - Utilizar Gradle 8.13 o superior según la compatibilidad oficial.
+   - Configurar Kotlin 2.2.x o superior compatible.
+
+4. Flutter:
+   
+   - Utilizar Flutter 3.44 o superior.
+   - Resolver todas las incompatibilidades entre Dart, Flutter y las dependencias.
+   - Corregir cualquier error producido por flutter pub get.
+
+5. Plugins sin namespace:
+   
+   - Detectar plugins antiguos que no declaren namespace.
+   - Actualizarlos, sustituirlos o corregir su configuración de forma mantenible.
+   - No aplicar parches destructivos a dependencias innecesariamente.
+
+6. NDK y CMake:
+   
+   - Configurar el NDK compatible con Flutter y sus dependencias.
+   - Instalar y configurar CMake 3.22.1 o la versión compatible requerida.
+   - Comprobar los plugins que utilizan código nativo.
+
+7. local.properties:
+   
+   - Eliminar rutas absolutas pertenecientes a Windows.
+   - Permitir que Flutter regenere las rutas locales.
+   - No incluir rutas personales de compilación en el repositorio.
+
+8. Firma Release:
+   
+   - Preparar correctamente la firma de APK Release.
+   - Permitir generar un keystore propio.
+   - No inventar contraseñas ni incluir claves privadas en Git.
+   - Permitir configurar la firma mediante variables de entorno o GitHub Secrets.
+   - Si no existe una firma de producción, explicar cómo crearla y conservarla.
+   - No distribuir APK Release sin firma válida.
+
+9. Android SDK:
+   
+   - Configurar compileSdkVersion 36 o el requerido por las dependencias.
+   - Mantener minSdkVersion 24, salvo que alguna dependencia obligue a cambiarlo.
+   - Revisar targetSdkVersion y mantener las particularidades necesarias para bt-server y torrents.
+   - Documentar cualquier incompatibilidad con versiones recientes de Android.
+
+10. Permisos:
+    
+    - Auditar AndroidManifest.xml.
+    - Añadir únicamente los permisos realmente necesarios.
+    - Revisar almacenamiento, notificaciones, red, torrents, descargas, multimedia y DLNA.
+    - Comprobar que los permisos funcionen en las versiones modernas de Android.
+    - No solicitar permisos innecesarios.
+
+11. Interfaz Android:
+    
+    - Comprobar todas las rutas y pantallas.
+    - Corregir referencias a GoRouter que no estén inicializadas.
+    - Separar correctamente las pantallas exclusivas de escritorio.
+    - Revisar widgets Fluent UI incompatibles con Android Material.
+    - Comprobar orientación, navegación, controles y reproducción.
+
+12. Dependencias:
+    
+    - Revisar flutter_windows_webview y otras dependencias específicas de escritorio.
+    - Asegurar que las implementaciones Android no dependan de bibliotecas exclusivas de Windows.
+    - Revisar isar y su compatibilidad con la versión de Dart.
+    - No eliminar funcionalidades originales para conseguir que compile.
+
+FASE 3. LOGO OFICIAL DE JIRUHUB
+
+Descarga el logo original desde:
+
+https://raw.githubusercontent.com/jephersonRD/JiruHub/main/icons/jiruApk.png
+
+Utilízalo como icono oficial de la aplicación Android.
+
+Requisitos:
+
+- Configurar el icono del launcher.
+- Generar las variantes necesarias para las densidades Android.
+- Crear los recursos mipmap correspondientes.
+- Configurar adaptive icons cuando sea posible.
+- Mantener el diseño original del logo.
+- No sustituirlo por un icono genérico.
+- Comprobar que aparezca correctamente en el launcher, ajustes y pantalla de información de la aplicación.
+
+Utiliza flutter_launcher_icons o una implementación equivalente correctamente configurada.
+
+FASE 4. GENERACIÓN DE APK POR ARQUITECTURA
+
+Necesito los siguientes archivos APK:
+
+1. JiruHub-arm64-v8a.apk
+   Para dispositivos Android ARM64 de 64 bits.
+
+2. JiruHub-armeabi-v7a.apk
+   Para dispositivos ARM de 32 bits.
+
+3. JiruHub-x86_64.apk
+   Para dispositivos Android x86 de 64 bits.
+
+4. JiruHub-universal.apk
+   APK universal que incluya las arquitecturas compatibles para funcionar en diferentes dispositivos Android.
+
+No confundas un APK universal con un APK independiente de arquitectura.
+
+Utiliza el mecanismo oficial de Flutter para generar APK separados:
+
+flutter build apk --release --split-per-abi
+
+Y realiza una compilación universal independiente:
+
+flutter build apk --release
+
+Comprueba las rutas de salida reales de Flutter y copia los archivos a una carpeta final:
+
+dist/apk/
+
+Renombra los APK de manera clara y profesional.
+
+FASE 5. GITHUB ACTIONS AUTOMATIZADO
+
+Prepara un workflow de GitHub Actions para que pueda compilar JiruHub automáticamente desde GitHub.
+
+El workflow debe:
+
+- Utilizar Ubuntu.
+- Instalar Flutter 3.44 o compatible.
+- Instalar JDK 17.
+- Instalar Android SDK, Build Tools y NDK necesarios.
+- Instalar las dependencias.
+- Ejecutar flutter pub get.
+- Ejecutar flutter analyze.
+- Ejecutar las pruebas disponibles.
+- Compilar los APK por arquitectura.
+- Compilar el APK universal.
+- Comprobar que todos los APK existan y tengan un tamaño válido.
+- Comprobar sus firmas.
+- Publicar los cuatro APK como GitHub Actions Artifacts.
+- Opcionalmente permitir crear un GitHub Release con los cuatro APK cuando se ejecute mediante una etiqueta de versión.
+
+La firma debe configurarse de manera segura mediante GitHub Secrets. Nunca subir el keystore ni sus contraseñas al repositorio.
+
+FASE 6. SEGURIDAD Y VIRUSTOTAL
+
+Quiero que JiruHub sea una aplicación legítima, transparente y segura.
+
+No introduzcas:
+
+- Código malicioso.
+- Publicidad oculta.
+- Spyware.
+- Recopilación de información sin consentimiento.
+- Descargas o ejecuciones ocultas.
+- Código ofuscado innecesariamente.
+- Empaquetadores o protectores que puedan generar falsos positivos.
+- Permisos innecesarios.
+- Bibliotecas sospechosas.
+
+Conserva las funciones originales de la aplicación.
+
+Realiza una auditoría de seguridad:
+
+1. Examina las dependencias.
+2. Revisa los permisos Android.
+3. Comprueba las conexiones de red.
+4. Busca comportamientos sospechosos.
+5. Comprueba que no existan archivos ejecutables desconocidos.
+6. Comprueba que no haya scripts que descarguen o ejecuten código sin autorización.
+7. Revisa los mecanismos de actualización y extensiones JavaScript.
+8. Comprueba que las extensiones no puedan ejecutar acciones peligrosas fuera de sus permisos previstos.
+
+Prepara los APK sin empaquetadores sospechosos ni técnicas para evadir antivirus.
+
+IMPORTANTE SOBRE VIRUSTOTAL:
+
+No puedes garantizar que todos los motores de VirusTotal den cero detecciones. Sin embargo, debes minimizar los falsos positivos mediante compilaciones limpias, dependencias legítimas, firma válida, código transparente y ausencia de técnicas sospechosas.
+
+Si algún antivirus detecta el APK:
+
+- Identifica el motor que genera la detección.
+- Investiga la causa.
+- Determina si es un falso positivo o un problema real.
+- No ocultes ni desactives mecanismos de seguridad para evitar detecciones.
+- Documenta los resultados y proporciona información para solicitar una revisión al proveedor correspondiente.
+
+FASE 7. VERIFICACIÓN FINAL
+
+No declares el proyecto terminado solamente porque Gradle haya comenzado a compilar.
+
+Debes verificar:
+
+- Compilación Release exitosa.
+- APK de cada arquitectura generado.
+- APK universal generado.
+- Firmas válidas.
+- Icono correcto.
+- Package ID correcto.
+- Versión correcta.
+- Dependencias resueltas.
+- Ausencia de errores críticos de análisis.
+- Compatibilidad de las bibliotecas nativas.
+- Instalación y arranque en dispositivos o emuladores compatibles.
+
+Si tienes acceso a emuladores, instala y ejecuta los APK para comprobar que la aplicación arranca correctamente.
+
+No afirmes que una prueba se realizó si no pudiste ejecutarla.
+
+FASE 8. ENTREGA
+
+Al terminar, proporciona:
+
+1. Lista de archivos modificados.
+2. Lista de errores corregidos.
+3. Dependencias actualizadas.
+4. Configuración Android final.
+5. Workflow de GitHub Actions.
+6. Los cuatro APK Release.
+7. Resultado de las pruebas.
+8. Resultado de la auditoría de seguridad.
+9. Instrucciones para instalar cada versión.
+10. Instrucciones para generar futuras versiones.
+
+Guarda los archivos generados en:
+
+dist/apk/
+
+Si utilizas GitHub Actions, deja el workflow preparado para descargar los APK desde la sección Actions del repositorio.
+
+---
+
+REGLAS IMPORTANTES
+
+- Trabaja directamente sobre el repositorio existente.
+- No crees una aplicación nueva desde cero.
+- No reemplaces JiruHub por una aplicación de demostración.
+- No elimines funciones para solucionar errores.
+- No inventes resultados de compilación.
+- No dejes archivos de configuración incompletos.
+- No dejes dependencias sin resolver.
+- No te detengas después de hacer el análisis.
+- Corrige los problemas y continúa con las compilaciones.
+- Si aparece un error, investiga su causa y solución antes de continuar.
+- Conserva los cambios necesarios para futuras compilaciones.
+- Prioriza GitHub Actions si el entorno local no dispone de suficiente RAM o almacenamiento.
+
+OBJETIVO FINAL: ENTREGAR CUATRO APK RELEASE FUNCIONALES, CORRECTAMENTE FIRMADOS, CON EL LOGO OFICIAL DE JIRUHUB Y CON EL PROYECTO ANDROID COMPLETAMENTE REPARADO Y LISTO PARA FUTURAS ACTUALIZACIONES.
