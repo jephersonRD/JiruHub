@@ -1,6 +1,6 @@
 // ==MiruExtension==
 // @name         JiruPlus
-// @version      v0.1.7
+// @version      v0.1.8
 // @author       JephMD
 // @lang         es
 // @license      MIT
@@ -77,9 +77,17 @@ export default class extends Extension {
     const out = [];
     let items = [];
     try {
-      items = await this.querySelectorAll(res, "div.row > div");
+      // Latanime pasó de "div.row > div" a tarjetas <article>.
+      items = await this.querySelectorAll(res, "article");
     } catch (_) {
       items = [];
+    }
+    if (!items.length) {
+      try {
+        items = await this.querySelectorAll(res, "div.row > div");
+      } catch (_) {
+        items = [];
+      }
     }
     for (const el of items) {
       const html = el.content;
@@ -87,13 +95,17 @@ export default class extends Extension {
       if (!url || url.indexOf("/anime/") === -1) continue;
 
       let title = "";
-      try {
-        title = ((await this.querySelector(html, "div.seriedetails > h3").text) || "").trim();
-      } catch (_) {}
-      if (!title) {
+      for (const selector of ["div.seriedetails > h2", "h2", "div.seriedetails > h3", "h3"]) {
+        if (title) break;
         try {
-          title = ((await this.querySelector(html, "h3").text) || "").trim();
+          title = ((await this.querySelector(html, selector).text) || "").trim();
         } catch (_) {}
+      }
+      if (!title) {
+        const heading = html.match(/<h[23][^>]*>([\s\S]*?)<\/h[23]>/i);
+        if (heading) {
+          title = heading[1].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+        }
       }
 
       let cover = await this.getAttributeText(html, "img", "data-src");
